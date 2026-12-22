@@ -38,10 +38,10 @@ The résumé is the supplied original, including its contact details. The site d
 Reviewed December 17, 2026.
 
 - Supplied résumé: `Kaviya_Senthil_Nathan_Resume.pdf`. Source for education, experience dates, methods, and quantitative accomplishments. Text is adapted for a portfolio; no publications, awards, or findings beyond those supplied are invented.
-- [Official MiKTMC profile](https://www.miktmc.org/people/nathan): confirms her name and title, Research Lab Tech Intermediate, and supplies the portrait.
-- [MiKTMC people page](https://www.miktmc.org/people): confirms her membership in the Biomarkers team.
+- Résumé download replaced with the latest PDF supplied on December 21, 2026. Its public filename is preserved so existing download links continue to work.
+- [MiKTMC people page](https://www.miktmc.org/people): lists her on the Biomarkers team. Site links use this team directory in place of the individual profile.
 - [MiKTMC homepage](https://www.miktmc.org/): current organization name, Michigan Kidney Translational Medicine Center. The résumé uses the earlier “Core” wording.
-- [Original portrait](https://cdn.prod.website-files.com/64de5806597e830fa8dce130/69123b4a6730f19f7aca8894_nathan_2025-11_MPHOTO-217.webp): downloaded without image manipulation; the browser crops it responsively. Attribution links to the official profile in the page footer. Portrait rights remain with the original rights holder.
+- [Original portrait](https://cdn.prod.website-files.com/64de5806597e830fa8dce130/69123b4a6730f19f7aca8894_nathan_2025-11_MPHOTO-217.webp): downloaded without image manipulation; the browser crops it responsively. Attribution links to the team directory in the page footer. Portrait rights remain with the original rights holder.
 - DM Sans and Source Serif 4: locally hosted Google Fonts under the SIL Open Font License. License notices are included in `assets/fonts`.
 - Scientific line illustrations are original decorative schematics, not experimental images or data.
 
