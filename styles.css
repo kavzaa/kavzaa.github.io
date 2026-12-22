@@ -400,16 +400,6 @@ h3 {
   height: 1px;
   background: #849575;
 }
-.portrait-index {
-  position: absolute;
-  top: 47%;
-  right: -14px;
-  transform: rotate(90deg) translateX(50%);
-  transform-origin: right;
-  font-size: 8px;
-  letter-spacing: 0.2em;
-  color: #5d6e52;
-}
 .affiliation-strip {
   border-block: 1px solid var(--line);
 }
@@ -1069,9 +1059,6 @@ details[open] summary svg {
   .portrait-composition {
     padding-inline: 10px;
   }
-  .portrait-index {
-    right: -10px;
-  }
   .portrait-caption {
     font-size: 9px;
     gap: 10px;
@@ -1277,10 +1264,6 @@ details[open] summary svg {
     font-size: 10px;
     padding-top: 20px;
   }
-  .portrait-index {
-    font-size: 7px;
-    right: -10px;
-  }
   .affiliation-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -1456,11 +1439,6 @@ details[open] summary svg {
     padding-block: 24px;
     min-height: 0;
     font-size: 9px;
-  }
-  .footer-inner > a:not(.back-top) {
-    order: 3;
-    flex-basis: 100%;
-    font-size: 8px;
   }
   .back-top {
     margin-left: auto;

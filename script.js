@@ -29,6 +29,20 @@ document.addEventListener("click", (event) => {
 });
 window.matchMedia("(min-width: 901px)").addEventListener("change", closeMenu);
 
+// Scroll explicitly so returning home also works when #top is already in the URL.
+document.querySelectorAll('a[href="#top"]').forEach((link) => {
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    closeMenu();
+    document.querySelector(".brand").focus({ preventScroll: true });
+    history.replaceState(null, "", "#top");
+    window.scrollTo({
+      top: 0,
+      behavior: "instant",
+    });
+  });
+});
+
 const sectionLinks = [...navigation.querySelectorAll('a[href^="#"]')];
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
